@@ -1,0 +1,54 @@
+# Flutter and Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/build/
+
+# IDE and generated native files
+**/.idea/
+**/.vs/
+**/*.iml
+**/*.user
+**/Generated.xcconfig
+**/ephemeral/
+
+# .NET spike leftovers
+src/**/bin/
+src/**/obj/
+
+# Local secrets and signing material
+*.jks
+*.keystore
+*.pfx
+*.p12
+key.properties
+app/pubspec_overrides.yaml
+app/ohos/build-profile.json5
+
+# Local verification artifacts
+/.tmp/
+/.tools/
+/third_party/
+/data/
+/docs/evidence/
+/AGENTS.md
+/.codex/
+/server/.env
+/server/.venv/
+/server/.pytest_cache/
+/server/data/
+/server/*.egg-info/
+**/__pycache__/
+*.pyc
+
+# Local toolchain and build output
+/app/dist/
+*.obj
+*.lib
+*.exp
+*.exe
+
+# OS files
+Thumbs.db
+.DS_Store

@@ -1,0 +1,19 @@
+services:
+  coturn:
+    image: coturn/coturn:4.6.3
+    restart: unless-stopped
+    network_mode: host
+    command:
+      - -n
+      - --log-file=stdout
+      - --lt-cred-mech
+      - --use-auth-secret
+      - --static-auth-secret=${BESIRO_TURN_SECRET}
+      - --realm=${BESIRO_TURN_REALM}
+      - --server-name=${BESIRO_TURN_REALM}
+      - --external-ip=${BESIRO_PUBLIC_IP}
+      - --fingerprint
+      - --no-cli
+      - --no-multicast-peers
+      - --min-port=49160
+      - --max-port=49200
